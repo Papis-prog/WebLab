@@ -1,0 +1,452 @@
+/* Corps de la page */ 
+body{ 
+margin:0; 
+font-family:Arial, Helvetica, sans-serif; 
+background:#f5f5f5; 
+} 
+/* En-tête / Bannière */
+.banniere{
+background:linear-gradient(135deg, #002b56, #0066cc);
+padding:45px 20px 35px;
+text-align:center;
+}
+.banniere-haut{
+max-width:900px;
+margin:0 auto;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+.banniere-texte .banniere-titre{
+margin:0;
+font-size:2.6rem;
+letter-spacing:1px;
+color:#ffffff;
+}
+.banniere-soustitre{
+margin:8px 0 0;
+font-style:italic;
+color:#cfe3ff;
+}
+.banniere-illustration{
+display:block;
+width:170px;
+height:auto;
+filter:drop-shadow(0 8px 14px rgba(0,0,0,0.3));
+}
+/* Bandeau d'icônes, dans le flux normal (plus de superposition) */
+.banniere-icones{
+display:inline-flex;
+gap:18px;
+background:white;
+padding:10px 26px;
+border-radius:50px;
+margin-top:30px;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+.banniere-icones i{
+font-size:1.7rem;
+transition:transform 0.25s ease;
+}
+.banniere-icones i:hover{
+transform:translateY(-4px) scale(1.1);
+}
+/* Menu */
+.menu-principal{
+margin-top:0;
+}
+.menu{ 
+list-style:none; 
+margin:0; 
+padding:0; 
+display:flex; 
+justify-content:center; 
+background:#0066cc; 
+} 
+.menu li{ 
+margin:0; 
+} 
+.menu li a{ 
+display:block; 
+color:white; 
+padding:15px 25px; 
+text-decoration:none; 
+} 
+.menu li a:hover{ 
+background:#004080; 
+} 
+/* Contenu */ 
+main{ 
+width:65%; 
+max-width:760px;
+margin:24px auto; 
+background:white; 
+padding:16px; 
+border-radius:8px; 
+box-shadow:0 0 10px gray; 
+} 
+/* Formulaire */ 
+form.contact-form {
+width: 100%;
+margin:0 auto 30px;
+}
+input, 
+textarea,
+select{ 
+width:50%; 
+padding:10px; 
+border:1px solid #999; 
+border-radius:5px;
+background:white;
+font-family:inherit;
+box-sizing:border-box;
+} 
+.confirmation{
+width:100%;
+max-width:620px;
+margin:0 auto 16px;
+background:#e6f4ea;
+border:1px solid #34a853;
+color:#1e6b34;
+padding:12px 16px;
+border-radius:6px;
+}
+.erreurs{
+width:100%;
+max-width:620px;
+margin:0 auto 15px;
+background:#fdecea;
+border:1px solid #e04b3f;
+color:#a12a20;
+padding:12px 16px;
+border-radius:6px;
+}
+.erreurs ul{
+margin:5px 0 0;
+padding-left:20px;
+}
+.champ-invalide{
+border-color:#e04b3f !important;
+background:#fff5f5;
+}
+input[type=submit]{ 
+width:auto; 
+min-width:140px;
+padding:10px 16px;
+background:#0066cc; 
+color:white; 
+border:none; 
+cursor:pointer; 
+}
+input[type=submit]:hover{ 
+background:#003366; 
+} 
+/* Pied de page */ 
+footer{ 
+background:#003366; 
+color:white; 
+text-align:center; 
+padding:15px; 
+margin-top:30px; 
+}
+/*Page bootstrap.php*/
+/* Menu latéral gauche fixe gris clair style W3Schools */
+/* Sidebar: fixed to viewport top under header, full height minus header */
+.sidebar {
+    background-color: #f1f1f1;
+    position: relative; /* default; JS will override to absolute/fixed when needed */
+    top: auto;
+    left: 0;
+    width: 240px; /* fixed width to avoid overlap */
+    overflow: visible; /* no internal scrollbar */
+    height: auto;
+    padding-top: 15px;
+    z-index: 1000;
+}
+
+        .sidebar-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #000;
+            padding: 10px 15px;
+            text-transform: uppercase;
+        }
+        
+        /* L'unique bouton de la liste déroulante globale */
+        .accordion-button {
+            background-color: #f1f1f1 !important;
+            color: #000 !important;
+            font-weight: bold;
+            font-size: 1rem;
+            border: none !important;
+            box-shadow: none !important;
+            padding: 12px 15px;
+        }
+        .accordion-button:not(.collapsed) { 
+            background-color: #e7e7e7 !important; 
+        }
+
+
+        /* Les thèmes à l'intérieur, non séparés */
+        .sidebar-links .nav-link {
+            color: #000;
+            padding: 10px 25px;
+            font-size: 0.95rem;
+            border-bottom: 1px solid #e7e7e7;
+        }
+        .sidebar-links .nav-link:hover { 
+            background-color: #ccc; 
+        }
+        
+        /* Couleur verte W3Schools pour l'élément actif */
+        .sidebar-links .nav-link.active-item { 
+            background-color: #04aa6d; 
+            color: white !important; 
+            font-weight: bold; 
+        }
+
+        /* Contenu à droite */
+/* Reserve space for the sidebar */
+.main-content {
+    margin-left: 260px; /* sidebar width + small gap */
+    padding: 40px 60px;
+}
+        
+        .theme-title {
+            border-left: 5px solid #04aa6d;
+            padding-left: 15px;
+        }
+
+/* ============================================
+   CARTES (page d'accueil) - empilées verticalement
+   ============================================ */
+
+/* Paragraphe d'introduction */
+.intro {
+    font-size: 1.05rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+.cartes {
+    display: flex;
+    flex-direction: column;    /* boîtes les unes SOUS les autres */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Chaque boîte (module) */
+.carte {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-top: 4px solid #0066cc;   /* liseré coloré en haut */
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.carte:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Icône en haut de chaque carte */
+.carte-icone {
+    font-size: 2.5rem;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.carte h3 {
+    color: #003366;
+    margin-top: 0;
+    border-bottom: 2px solid #0066cc;
+    padding-bottom: 8px;
+}
+.carte p {
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Mise en valeur du code dans le texte */
+.carte code {
+    background: #eef1f5;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 0.9em;
+    color: #003366;
+}
+
+/* Donne la couleur officielle aux icônes en fonction de la carte */
+.carte-html .carte-icone      { color: #e34f26; }
+.carte-css .carte-icone       { color: #264de4; }
+.carte-php .carte-icone       { color: #777bb3; }
+.carte-bootstrap .carte-icone { color: #7952b3; }
+.carte-jquery .carte-icone    { color: #0769ad; } /* Icône éclair jaune/bleu selon ton choix, ici bleu jQuery */
+
+/* Flèche "Lire la suite" en bas à droite */
+.lien-suite {
+    margin-top: auto;
+    align-self: flex-end;
+    color: #0066cc;
+    font-weight: bold;
+    text-decoration: none;
+    padding-top: 10px;
+}
+.lien-suite:hover {
+    color: #003366;
+    text-decoration: underline;
+}
+
+/* Force main visible if an overlay or header is covering it */
+main, .main-content {
+    width: 100%;
+    position: relative;
+    z-index: 999;
+    background: transparent;
+}
+
+/* Page PHP - thèmes avec menu latéral */
+.page-theme {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+    align-items: start;
+    overflow-x: auto;
+    width: 100%;
+}
+
+.menu-theme {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+}
+
+.menu-theme ul {
+    list-style: none;
+}
+
+.menu-theme li a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 6px;
+    color: #1a1a4d;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+}
+
+.menu-theme li a:hover,
+.menu-theme li a.theme-actif {
+    background: #1d4ed8;
+    color: #fff;
+}
+
+.contenu-theme {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 25px;
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.contenu-theme h2 {
+    color: #1a1a4d;
+    margin-bottom: 12px;
+}
+
+.bloc-capture {
+    margin: 18px 0;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    background: #fafbfc;
+}
+
+.bloc-capture img {
+    max-width: 100%;
+    border-radius: 6px;
+    display: block;
+}
+
+.bloc-capture figcaption {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 8px;
+}
+
+.bloc-resultat {
+    background: #101418;
+    color: #a3f7bf;
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-family: Consolas, monospace;
+    font-size: 0.9rem;
+    white-space: pre-line;
+}
+
+.bloc-resultat strong {
+    display: block;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* Responsive : menu latéral passe au-dessus sur mobile */
+@media (max-width: 700px) {
+    .page-theme { grid-template-columns: 1fr; }
+}
+
+/* Bloc "capture de code" */
+.bloc-code {
+    background: #1e1e2e;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+.code-header {
+    background: #2a2a3d;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.code-header .dot { width:12px; height:12px; border-radius:50%; }
+.dot-rouge  { background:#ff5f56; }
+.dot-jaune  { background:#ffbd2e; }
+.dot-vert   { background:#27c93f; }
+.code-header .titre-code {
+    margin-left: 10px;
+    color: #9ca3c9;
+    font-size: 0.8rem;
+    font-family: Consolas, monospace;
+}
+.bloc-code pre { margin:0; padding:20px; overflow-x:auto; max-width: 100%; }
+.bloc-code code {
+    font-family: Consolas, monospace;
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: #e0e0e0;
+    white-space: pre;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+.code-mot-cle       { color:#c792ea; }
+.code-fonction      { color:#82aaff; }
+.code-chaine        { color:#c3e88d; }
+.code-commentaire   { color:#6b7394; font-style:italic; }
+.code-variable      { color:#f78c6c; }

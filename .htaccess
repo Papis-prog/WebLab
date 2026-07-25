@@ -1,0 +1,17 @@
+RewriteEngine On
+
+# 1. Forcer HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 2. Forcer le www (une fois en https)
+RewriteCond %{HTTP_HOST} ^weblab-formation\.sn [NC]
+RewriteRule ^(.*)$ https://www.weblab-formation.sn/$1 [L,R=301]
+
+# 3. index.php et accueil.php affichent deux versions différentes de la page d'accueil :
+#    on redirige la racine du site vers la seule version indexée (accueil.php)
+#    pour éviter d'avoir deux URLs concurrentes sur la même intention de recherche.
+RewriteRule ^index\.php$ https://www.weblab-formation.sn/accueil.php [L,R=301]
+
+# 4. Page 404 personnalisée
+ErrorDocument 404 /404.html
